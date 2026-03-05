@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/anime",
+      "destination": "https://example.com/very-long-link",
+      "permanent": true
+    },
+    {
+      "source": "/pinterest",
+      "destination": "https://pinterest.com/long-url",
+      "permanent": true
+    }
+  ]
+}
